@@ -1,6 +1,6 @@
 Time: 13-04-2017, 9:00-10:30 am
 
-Place: TBD
+Place: 11.120
 
 Schedule:
 
