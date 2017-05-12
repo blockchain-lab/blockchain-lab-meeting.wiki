@@ -10,7 +10,7 @@ Presentation (20 min):
 
 Presenter: Oguzhan
 
-Title: About Random Number Generation with Blockchain
+Title: Leader Selection in Blockchain
 
 Presentation (20 min):
 
