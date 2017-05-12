@@ -16,7 +16,7 @@ Presentation (20 min):
 
 Presenter: Quinten
 
-Title:TBD
+Title: Scalable trust-based data dissemination
 
 Presentation (20 min):
 
